@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.log
+dataset/
+dataset_yolo.zip
+panoramas/
+scans/
+.pytest_cache/
